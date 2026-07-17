@@ -2,7 +2,7 @@
 
 Seja bem-vindo ao meu GitHub!
 
-Sou estudante do **Ensino Médio Técnico em Programação de Jogos Digitais**, apaixonado por tecnologia, desenvolvimento de software e criação de experiências interativas. Estou sempre buscando aprender novas ferramentas, aprimorar minhas habilidades e desenvolver projetos que unam criatividade e programação.
+Sou estudante do **Ensino Médio Firjan Sesi Maracanã com Curso Integrador em Programação de Jogos Digitais**, apaixonado por tecnologia, criação de experiências interativas. Estou sempre buscando aprender novas ferramentas, aprimorar minhas habilidades e desenvolver projetos que unam criatividade e programação.
 
 ## Sobre mim
 
