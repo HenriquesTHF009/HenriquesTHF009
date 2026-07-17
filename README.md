@@ -1,16 +1,59 @@
-## Hi there 👋
+# Olá! Eu sou Raphael Henriques da Silva
 
-<!--
-**HenriquesTHF009/HenriquesTHF009** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Seja bem-vindo ao meu GitHub!
 
-Here are some ideas to get you started:
+Sou estudante do **Ensino Médio Técnico em Programação de Jogos Digitais**, apaixonado por tecnologia, desenvolvimento de software e criação de experiências interativas. Estou sempre buscando aprender novas ferramentas, aprimorar minhas habilidades e desenvolver projetos que unam criatividade e programação.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mim
+
+* Desenvolvedor de Jogos em formação
+* Desenvolvedor Full Stack iniciante
+* Interesse em Design e Modelagem 3D
+* Sempre estudando novas tecnologias
+* Gosto de trabalhar em equipe e enfrentar novos desafios
+
+## Tecnologias e Ferramentas
+
+### Linguagens
+
+* C#
+* HTML
+* CSS
+  
+### Desenvolvimento
+
+* Unity
+* Git
+* GitHub
+* Visual Studio
+
+### Design e Modelagem
+
+* Blender
+* Figma
+
+## Atualmente
+
+Atualmente estou desenvolvendo minhas habilidades em:
+
+* Desenvolvimento de jogos
+* Programação orientada a objetos
+* Desenvolvimento web
+* Estrutura de dados e algoritmos
+* Versionamento de código com Git
+
+## Objetivos
+
+Meu objetivo é evoluir constantemente como desenvolvedor, criando projetos que me desafiem tecnicamente e contribuam para meu crescimento profissional, sempre buscando aprender novas tecnologias e compartilhar conhecimento.
+
+## Contato
+
+Você pode entrar em contato comigo através das minhas redes profissionais:
+
+* LinkedIn
+* GitHub
+* Email
+
+---
+
+Obrigado por visitar meu perfil! Fique à vontade para explorar meus repositórios e acompanhar minha evolução como desenvolvedor.
