@@ -52,7 +52,6 @@ Você pode entrar em contato comigo através das minhas redes profissionais:
 
 * LinkedIn
 * GitHub
-* Email
 
 ---
 
